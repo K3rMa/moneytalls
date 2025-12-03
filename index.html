@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="MoneyTalls — stack your cash and learn how to make your money tall">
+  <title>moneytalls — Stack your cash</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">moneytalls</h1>
+      <p class="tag">Stack your cash and learn how to make your money tall</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <h2 id="hero-title">Start small. Grow tall.</h2>
+      <p>Interactive lessons and tools for younger audiences to learn investing, saving, and risk management.</p>
+      <div class="cta-row">
+        <button id="startBtn" class="btn primary">Get Started</button>
+        <a href="#calculator" class="btn secondary">Try the savings calculator</a>
+      </div>
+    </section>
+
+    <section id="calculator" class="card" aria-labelledby="calc-title">
+      <h3 id="calc-title">Savings & growth simulator</h3>
+      <label for="amount">Monthly deposit ($)</label>
+      <input id="amount" type="number" min="0" value="50">
+
+      <label for="months">Months</label>
+      <input id="months" type="number" min="1" value="12">
+
+      <label for="risk">Risk preference</label>
+      <input id="risk" type="range" min="0" max="100" value="30" aria-valuemin="0" aria-valuemax="100">
+      <div class="calc-output" aria-live="polite" id="proj">Projected: $0</div>
+    </section>
+
+    <section class="features" aria-labelledby="features-title">
+      <h3 id="features-title">Features</h3>
+      <ul>
+        <li>Guided lessons with checkpoints</li>
+        <li>Interactive simulators (risk slider, compound growth)</li>
+        <li>Kid-friendly UI with accessibility in mind</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> moneytalls — Learn to grow your money</div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

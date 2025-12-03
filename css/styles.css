@@ -1,0 +1,57 @@
+/* moneytalls — basic accessible styles and brand tokens */
+:root{
+  --brand-primary: #1EA362; /* vibrant money green */
+  --brand-accent: #FFC857;  /* warm accent for optimistic tone */
+  --bg: #F7FFF7;
+  --text: #0D1B2A;
+  --muted: #4B5563;
+  --radius: 10px;
+  --max-width: 960px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;}
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+}
+.container{
+  max-width:var(--max-width);
+  margin:0 auto;
+  padding:1rem;
+}
+.site-header{
+  background:linear-gradient(90deg,var(--brand-primary),#179459);
+  color:white;
+  padding:1.25rem 0;
+}
+.brand{margin:0;font-size:1.5rem;letter-spacing:0.06em}
+.tag{margin:0.25rem 0 0;font-weight:600;opacity:0.95}
+
+.hero{padding:2rem 0}
+.hero h2{margin:.2rem 0;font-size:1.6rem}
+.cta-row{display:flex;gap:.5rem;margin-top:1rem}
+.btn{border:0;padding:.6rem 1rem;border-radius:8px;cursor:pointer;font-weight:600}
+.btn.primary{background:var(--text);color:white}
+.btn.secondary{background:var(--brand-accent);color:var(--text)}
+
+.card{background:white;padding:1rem;border-radius:var(--radius);box-shadow:0 6px 18px rgba(13,27,42,0.08);margin:1rem 0}
+label{display:block;margin-top:.75rem;font-size:.9rem;color:var(--muted)}
+input[type="number"], input[type="range"]{width:100%;margin-top:.3rem}
+.calc-output{margin-top:.75rem;font-weight:700}
+
+.features ul{padding-left:1rem}
+.site-footer{padding:1rem 0;color:var(--muted);font-size:.9rem}
+
+/* Focus styles for accessibility */
+:focus{outline:3px solid color-mix(in srgb, var(--brand-accent) 40%, white);outline-offset:2px}
+
+/* Responsive */
+@media(min-width:640px){
+  .cta-row{gap:1rem}
+  .hero{display:flex;align-items:center;justify-content:space-between}
+  .hero p{max-width:50%}
+}
